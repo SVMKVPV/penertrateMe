@@ -44,3 +44,7 @@ npm test               # security test suite
 ```
 
 Only test systems you own or have written permission to test.
+
+## Red-team kit
+`redteam/` holds a local, scope-locked toolset that lets a Hermes agent on a local
+model test this site with real, logged evidence. See [redteam/README.md](redteam/README.md).
