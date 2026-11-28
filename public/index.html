@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home · BLVCK OAK</title>
+<meta name="description" content="BLVCK OAK — automation and digital systems for growing businesses.">
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/">BLVCK<span>·</span>OAK</a>
+  <nav>
+    <a href="/#services">Services</a>
+    <a href="/#contact">Contact</a>
+    <a href="/login" data-guest>Sign in</a>
+    <a href="/register" data-guest>Create account</a>
+    <a href="/account" data-user hidden>Account</a>
+    <a href="#" id="logout" data-user hidden>Sign out</a>
+  </nav>
+</div></header>
+<main>
+<section class="hero wrap">
+  <div class="eyebrow">Automation · Systems · Growth</div>
+  <h1>Built strong. Grown deliberately.</h1>
+  <p>BLVCK OAK designs the automation, websites and AI-assisted workflows that let small teams operate like large ones — without losing the human touch.</p>
+  <div class="actions">
+    <a class="btn" href="#contact">Start a project</a>
+    <a class="btn ghost" href="/register">Create an account</a>
+  </div>
+</section>
+<section id="services" class="wrap">
+  <h2>What we do</h2>
+  <div class="grid">
+    <div class="card"><h3>Websites</h3><p>Fast, secure, conversion-focused sites built on modern standards.</p></div>
+    <div class="card"><h3>Automation</h3><p>Enquiry handling, content planning and reporting pipelines that run themselves.</p></div>
+    <div class="card"><h3>AI Assistants</h3><p>Governed AI drafting tools with owner approval at every step.</p></div>
+    <div class="card"><h3>Analytics</h3><p>Clear dashboards that turn activity into decisions.</p></div>
+  </div>
+</section>
+<section id="contact" class="wrap pad">
+  <h2>Get in touch</h2>
+  <p class="muted">Tell us about your business and we will reply within two working days.</p>
+  <form id="contact-form" class="form" novalidate>
+    <label>Name <input name="name" required maxlength="80" autocomplete="name"></label>
+    <label>Email <input name="email" type="email" required maxlength="254" autocomplete="email"></label>
+    <label>Message <textarea name="message" required maxlength="2000"></textarea></label>
+    <button class="btn" type="submit">Send message</button>
+    <div class="status" role="status" aria-live="polite"></div>
+  </form>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>&copy; <span id="year"></span> BLVCK OAK. All rights reserved.</span>
+  <span>Powered by <strong>BLVCK OAK</strong></span>
+</div></footer>
+</body>
+</html>
